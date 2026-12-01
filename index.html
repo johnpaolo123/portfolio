@@ -4,32 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Paolo Rubico — Full Stack Developer</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <title>John Paolo Rubico — Aspiring Software Developer</title>
+    <meta name="description" content="Portfolio of John Paolo Rubico, an IT graduate from the Philippines building web applications with HTML, CSS, JavaScript, PHP and MySQL.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
     <link rel="stylesheet" href="index.css">
+    <noscript><style>section{opacity:1!important}</style></noscript>
 </head>
 
 <body>
 
-    <!-- Custom cursor -->
-    <div class="cursor" id="cursorDot" style="top:0;left:0;position:fixed">
-        <div class="cursor-dot"></div>
-    </div>
-    <div class="cursor" id="cursorRing" style="top:0;left:0;position:fixed">
-        <div class="cursor-ring"></div>
-    </div>
-    <div class="spotlight" id="spotlight"></div>
-
-    <div class="glow-blob a"></div>
-    <div class="glow-blob b"></div>
-
     <!-- ══ NAV ══ -->
     <nav>
-        <a href="#hero" class="nav-logo">JP<span>R</span></a>
+        <a href="#hero" class="nav-logo" aria-label="Back to top">JP<span>R</span></a>
         <div class="nav-links">
             <a href="#about">About</a>
             <a href="#education">Education</a>
@@ -38,9 +32,9 @@
             <a href="#projects">Projects</a>
             <a href="#contact" class="nav-cta">Get in Touch</a>
         </div>
-        <div class="hamburger" onclick="toggleMenu()">
+        <button class="hamburger" aria-label="Toggle menu" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMenu()">
             <span></span><span></span><span></span>
-        </div>
+        </button>
     </nav>
 
     <div class="mobile-menu" id="mobileMenu">
@@ -52,49 +46,46 @@
         <a href="#contact" onclick="closeMenu()">Get in Touch</a>
     </div>
 
-    <div class="shell">
+    <main class="shell">
 
         <!-- ══ HERO ══ -->
         <section class="hero" id="hero">
             <div class="hero-text">
                 <div class="hero-badges">
                     <div class="badge-avail">Open to Work</div>
-                <div class="badge-role">Aspiring Full Stack Developer</div>
+                    <div class="badge-role">Aspiring Software Developer</div>
                 </div>
                 <h1 class="hero-name">Hi, I'm<br><span class="grad">John Paolo</span></h1>
 
                 <div class="hero-typing">
-                    I <span class="typing-text" id="typingText"></span><span class="typing-cursor"></span>
+                    I <span class="typing-text" id="typingText">am an aspiring software developer.</span><span class="typing-cursor" aria-hidden="true"></span>
                 </div>
-
-                <p class="hero-desc">IT graduate from the Philippines crafting responsive, full-stack web apps with
-                    HTML, CSS, JavaScript, PHP & SQL. Open to freelance and full-time opportunities.</p>
+                <p class="hero-desc">
+                    IT graduate from the Philippines passionate about software
+                    development and building practical digital solutions.
+                    Experienced in developing web applications using HTML, CSS,
+                    JavaScript, PHP, and MySQL. Always eager to learn, explore
+                    new technologies, and turn ideas into reality through code.
+                </p>
 
                 <div class="hero-actions">
-                    <a href="RUBICO.pdf" download>
-                        <button class="btn-primary"><i class="fa-solid fa-download"></i> Download Resume</button>
-                    </a>
-                    <a href="#contact">
-                        <button class="btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</button>
-                    </a>
+                    <a href="RUBICO.pdf" download class="btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+                    <a href="#contact" class="btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
                 </div>
 
                 <div class="learning-chip">
-                    <i class="fa-solid fa-fire"></i> Currently learning: React & Laravel
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Turning Ideas into Practical Digital Solutions
                 </div>
-
                 <div class="stats-bar">
-                    <div class="stat"><span class="stat-val">2+</span><span class="stat-label">Projects Shipped</span>
-                    </div>
-                    <div class="stat"><span class="stat-val">5</span><span class="stat-label">Languages & DBs</span>
-                    </div>
-                    <div class="stat"><span class="stat-val">4+</span><span class="stat-label">Years Studying</span>
-                    </div>
+                    <div class="stat"><span class="stat-val">2+</span><span class="stat-label">Projects Shipped</span></div>
+                    <div class="stat"><span class="stat-val">5</span><span class="stat-label">Languages & DBs</span></div>
+                    <div class="stat"><span class="stat-val">4+</span><span class="stat-label">Years Studying</span></div>
                 </div>
             </div>
 
             <div class="hero-image">
-                <img src="profile1.jpg" alt="John Paolo Rubico">
+                <img src="profile1.jpg" alt="John Paolo Rubico" width="340" height="340" fetchpriority="high">
             </div>
         </section>
 
@@ -105,15 +96,19 @@
             <div class="section-divider"></div>
             <div class="about-grid">
                 <div>
-                    <p class="about-desc">I'm an IT graduate from the Philippines with a passion for web development and
-                        video editing. I love crafting websites that stand out — not just functional, but visually
-                        distinctive and memorable. Whether it's building a full-stack app or editing content that tells
-                        a story, I'm driven by the idea of creating things that leave an impression.</p>
+                    <p class="about-desc">
+                        I'm an IT graduate from the Philippines with a passion for
+                        programming and software development. I enjoy building
+                        practical digital solutions, exploring new technologies,
+                        and transforming ideas into functional applications.
+                        From developing web-based systems to working with databases,
+                        I'm always eager to learn, improve my skills, and create
+                        meaningful solutions through technology.
+                    </p>
                     <div class="about-chips">
                         <div class="chip"><i class="fa-solid fa-location-dot"></i> Lipa City, Batangas, PH</div>
                         <div class="chip"><i class="fa-solid fa-graduation-cap"></i> BS Information Technology</div>
                         <div class="chip"><i class="fa-solid fa-briefcase"></i> Open to opportunities</div>
-
                     </div>
                 </div>
                 <div class="about-card">
@@ -167,8 +162,7 @@
                         <p class="tl-school">Batangas State University — Lipa, Philippines</p>
                         <p>Specialized in Full Stack Web Development. Completed coursework in web systems, database
                             management, and software engineering.</p>
-                        <div class="tl-tags"><span class="tl-tag">Web Development</span><span class="tl-tag">Database
-                                Management</span><span class="tl-tag">Software Engineering</span></div>
+                        <div class="tl-tags"><span class="tl-tag">Web Development</span><span class="tl-tag">Database Management</span><span class="tl-tag">Software Engineering</span></div>
                     </div>
                 </div>
                 <div class="tl-item">
@@ -182,8 +176,7 @@
                         <p class="tl-school">St. Augustine School of Nursing — Lipa</p>
                         <p>Technical-Vocational-Livelihood track with ICT specialization — focused on computer
                             programming, web design, and technical skills.</p>
-                        <div class="tl-tags"><span class="tl-tag">ICT TVL</span><span class="tl-tag">Computer
-                                Programming</span><span class="tl-tag">Web Design</span></div>
+                        <div class="tl-tags"><span class="tl-tag">ICT TVL</span><span class="tl-tag">Computer Programming</span><span class="tl-tag">Web Design</span></div>
                     </div>
                 </div>
             </div>
@@ -205,26 +198,6 @@
                         <span class="skill-pill"><i class="devicon-css3-plain colored"></i> CSS3</span>
                         <span class="skill-pill"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
                     </div>
-                    <div class="skill-bar-list">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>HTML5</span><span>90%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="90"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>CSS3</span><span>85%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="75"></div>
-                            </div>
-                        </div>
-                    </div>
                 </div>
                 <div class="skill-card">
                     <div class="skill-card-head">
@@ -235,26 +208,6 @@
                         <span class="skill-pill"><i class="devicon-php-plain colored"></i> PHP</span>
                         <span class="skill-pill"><i class="devicon-mysql-plain colored"></i> MySQL</span>
                         <span class="skill-pill"><i class="devicon-postgresql-plain colored"></i> SQL</span>
-                    </div>
-                    <div class="skill-bar-list">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>PHP</span><span>80%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>MySQL</span><span>78%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="78"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>SQL</span><span>75%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="75"></div>
-                            </div>
-                        </div>
                     </div>
                 </div>
                 <div class="skill-card">
@@ -267,28 +220,7 @@
                         <span class="skill-pill"><i class="devicon-git-plain colored"></i> Git</span>
                         <span class="skill-pill"><i class="devicon-github-original"></i> GitHub</span>
                     </div>
-                    <div class="skill-bar-list">
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>VS Code</span><span>95%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="95"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>Git</span><span>70%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="70"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <div class="skill-bar-label"><span>GitHub</span><span>72%</span></div>
-                            <div class="skill-bar-track">
-                                <div class="skill-bar-fill" data-width="72"></div>
-                            </div>
-                        </div>
-                    </div>
                 </div>
-
             </div>
         </section>
 
@@ -298,7 +230,6 @@
             <h2 class="section-title">Services</h2>
             <div class="section-divider"></div>
             <div class="services-grid">
-
                 <div class="svc-card">
                     <div class="svc-icon"><i class="fa-solid fa-globe"></i></div>
                     <h3>Web Development</h3>
@@ -310,7 +241,6 @@
                         <li>Mobile-first responsive layout</li>
                     </ul>
                 </div>
-
                 <div class="svc-card">
                     <div class="svc-icon"><i class="fa-solid fa-cart-shopping"></i></div>
                     <h3>E-Commerce Sites</h3>
@@ -322,7 +252,6 @@
                         <li>Secure user authentication</li>
                     </ul>
                 </div>
-
                 <div class="svc-card">
                     <div class="svc-icon"><i class="fa-solid fa-database"></i></div>
                     <h3>Database Design</h3>
@@ -334,7 +263,6 @@
                         <li>Data modeling & relationships</li>
                     </ul>
                 </div>
-
             </div>
         </section>
 
@@ -344,48 +272,40 @@
             <h2 class="section-title">Projects</h2>
             <div class="section-divider"></div>
             <div class="projects-grid">
-                <div class="proj-card">
+                <article class="proj-card">
                     <div class="proj-thumb">
-                        <img src="sopiaandsabrina.png" alt="Sopia and Sabrina Bikestore"
-                            onerror="this.parentElement.innerHTML='<div class=proj-thumb-fallback><i class=fa-solid\ fa-bicycle></i></div>'">
+                        <img src="sopiaandsabrina.png" alt="Sopia and Sabrina Bikestore screenshot" width="600" height="360"
+                            loading="lazy" decoding="async"
+                            onerror="this.parentElement.innerHTML='<div class=&quot;proj-thumb-fallback&quot;><i class=&quot;fa-solid fa-bicycle&quot;></i></div>'">
                         <div class="proj-overlay"></div>
                     </div>
                     <div class="proj-body">
-                        <h3>Sopia & Sabrina Bikestore</h3>
-                        <p>A bike shop platform with separate Admin and Customer interfaces. Admin manages inventory,
-                            products, and orders. Customers can browse and purchase bikes online.</p>
-                        <div class="proj-tags"><span class="proj-tag">PHP</span><span class="proj-tag">MySQL</span><span
-                                class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span
-                                class="proj-tag">JavaScript</span></div>
+                        <h3><a class="proj-title-link" href="project-bikestore.html">Sopia & Sabrina Bikestore</a></h3>
+                        <p>An online bike shop with separate Admin and Customer interfaces for managing and buying bikes.</p>
+                        <div class="proj-tags"><span class="proj-tag">PHP</span><span class="proj-tag">MySQL</span><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">JavaScript</span></div>
                         <div class="proj-links">
-                            <a href="https://github.com/johnpaolo123/ecommerce" target="_blank"><i
-                                    class="fa-brands fa-github"></i> Code</a>
-                            <a href="https://www.sopiaandsabrinabikestore.com" target="_blank"><i
-                                    class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/johnpaolo123/ecommerce" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://www.sopiaandsabrinabikestore.com" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
                         </div>
                     </div>
-                </div>
-                <div class="proj-card">
+                </article>
+                <article class="proj-card">
                     <div class="proj-thumb">
-                        <img src="discoverease.png" alt="DiscoverEase"
-                            onerror="this.parentElement.innerHTML='<div class=proj-thumb-fallback><i class=fa-solid\ fa-magnifying-glass></i></div>'">
+                        <img src="discoverease.png" alt="DiscoverEase screenshot" width="600" height="360"
+                            loading="lazy" decoding="async"
+                            onerror="this.parentElement.innerHTML='<div class=&quot;proj-thumb-fallback&quot;><i class=&quot;fa-solid fa-magnifying-glass&quot;></i></div>'">
                         <div class="proj-overlay"></div>
                     </div>
                     <div class="proj-body">
-                        <h3>DiscoverEase</h3>
-                        <p>A Lost & Found Management System for the Batangas State University community, helping
-                            students and staff report, track, and recover lost items efficiently.</p>
-                        <div class="proj-tags"><span class="proj-tag">PHP</span><span class="proj-tag">MySQL</span><span
-                                class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span
-                                class="proj-tag">JavaScript</span></div>
+                        <h3><a class="proj-title-link" href="project-discoverease.html">DiscoverEase</a></h3>
+                        <p>A Lost & Found Management System that helps the BatStateU community report, track and recover lost items.</p>
+                        <div class="proj-tags"><span class="proj-tag">PHP</span><span class="proj-tag">MySQL</span><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">JavaScript</span></div>
                         <div class="proj-links">
-                            <a href="https://github.com/johnpaolo123/DiscoverEase" target="_blank"><i
-                                    class="fa-brands fa-github"></i> Code</a>
-                            <a href="https://discoverease.byethost7.com" target="_blank"><i
-                                    class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/johnpaolo123/DiscoverEase" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="https://discoverease.byethost7.com" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </section>
 
@@ -399,133 +319,125 @@
                     <p class="contact-desc">Have a project in mind or want to work together? Feel free to reach out —
                         I'd love to hear from you and discuss how we can build something great.</p>
                     <div class="contact-links">
-                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=paolorubico13@gmail.com" target="_blank"
-                            class="contact-link"><i
-                                class="fa-solid fa-envelope"></i><span>paolorubico13@gmail.com</span></a>
-                        <a href="https://github.com/johnpaolo123" target="_blank" class="contact-link"><i
-                                class="fa-brands fa-github"></i><span>github.com/johnpaolo123</span></a>
-                        <a href="https://www.linkedin.com/in/john-paolo-rubico-38a931401/" target="_blank"
-                            class="contact-link"><i
-                                class="fa-brands fa-linkedin"></i><span>linkedin.com/in/johnpaolorubico</span></a>
-                        <a href="https://www.facebook.com/johnpaolorubico" target="_blank" class="contact-link"><i
-                                class="fa-brands fa-facebook"></i><span>facebook.com/johnpaolorubico</span></a>
+                        <a href="mailto:paolorubico13@gmail.com" class="contact-link"><i class="fa-solid fa-envelope"></i><span>paolorubico13@gmail.com</span></a>
+                        <a href="https://github.com/johnpaolo123" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-github"></i><span>github.com/johnpaolo123</span></a>
+                        <a href="https://www.linkedin.com/in/john-paolo-rubico-38a931401/" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-linkedin"></i><span>linkedin.com/in/johnpaolorubico</span></a>
+                        <a href="https://www.facebook.com/johnpaolorubico" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-facebook"></i><span>facebook.com/johnpaolorubico</span></a>
                     </div>
                 </div>
-                <form class="contact-form" method="POST" action="https://formspree.io/f/xwvzqebd">
-                    <input type="text" name="name" placeholder="Your name">
-                    <input type="email" name="email" placeholder="Your email">
-                    <textarea name="message" placeholder="Your message..."></textarea>
-                    <button type="submit" class="btn-primary" style="align-self:flex-start;cursor:pointer;">
-                        <i class="fa-solid fa-paper-plane"></i> Send Message
-                    </button>
+                <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/xwvzqebd">
+                    <label class="sr-only" for="cf-name">Your name</label>
+                    <input id="cf-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
+                    <label class="sr-only" for="cf-email">Your email</label>
+                    <input id="cf-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+                    <label class="sr-only" for="cf-message">Your message</label>
+                    <textarea id="cf-message" name="message" placeholder="Your message..." required minlength="10"></textarea>
+                    <!-- spam trap: real people never see or fill this -->
+                    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+                    <input type="hidden" name="_subject" value="New message from your portfolio">
+                    <button type="submit" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </section>
 
         <!-- ══ FOOTER ══ -->
         <footer>
-            <p>© 2025 John Paolo Rubico. All rights reserved.</p>
+            <p>© 2026 John Paolo Rubico. All rights reserved.</p>
             <div class="footer-socials">
-                <a href="https://github.com/johnpaolo123" target="_blank"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/john-paolo-rubico-38a931401/" target="_blank"><i
-                        class="fa-brands fa-linkedin"></i></a>
-                <a href="https://www.facebook.com/johnpaolorubico" target="_blank"><i
-                        class="fa-brands fa-facebook"></i></a>
+                <a href="https://github.com/johnpaolo123" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/john-paolo-rubico-38a931401/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/johnpaolorubico" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
             </div>
         </footer>
-    </div>
+    </main>
 
-    <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <button class="back-top" id="backTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
     <script>
-        // ── Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', function (e) {
-                const t = document.querySelector(this.getAttribute('href'));
-                if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-            });
-        });
+        // ── Mobile menu
+        function toggleMenu() {
+            const open = document.getElementById('mobileMenu').classList.toggle('open');
+            document.querySelector('.hamburger').setAttribute('aria-expanded', open);
+        }
+        function closeMenu() {
+            document.getElementById('mobileMenu').classList.remove('open');
+            document.querySelector('.hamburger').setAttribute('aria-expanded', 'false');
+        }
 
-        // ── Scroll reveal
-        const revealObs = new IntersectionObserver(entries => {
-            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        // ── Scroll reveal (stops observing once visible)
+        const revealObs = new IntersectionObserver((entries, obs) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+            });
         }, { threshold: 0.08 });
         document.querySelectorAll('section:not(.hero)').forEach(s => revealObs.observe(s));
 
-        // ── Back to top
+        // ── Back to top (passive; only touches the DOM when state changes)
         const topBtn = document.getElementById('backTop');
-        window.addEventListener('scroll', () => topBtn.classList.toggle('visible', window.scrollY > 400));
+        let topVisible = false;
+        window.addEventListener('scroll', () => {
+            const show = window.scrollY > 400;
+            if (show !== topVisible) { topVisible = show; topBtn.classList.toggle('visible', show); }
+        }, { passive: true });
 
-        // ── Mobile menu
-        function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
-        function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+        // ── Typing animation (skipped for reduced-motion users; static text stays)
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const phrases = [
+                'an aspiring software developer.',
+                'building practical digital solutions.',
+                'developing responsive web applications.',
+                'exploring new technologies.',
+                'turning ideas into reality through code.'
+            ];
+            let pi = 0, ci = 0, deleting = false;
+            const typingEl = document.getElementById('typingText');
 
-        // ── Custom cursor + spotlight
-        const cursorDot = document.getElementById('cursorDot');
-        const cursorRing = document.getElementById('cursorRing');
-        const spotlight = document.getElementById('spotlight');
-        let mx = 0, my = 0, rx = 0, ry = 0;
-
-        document.addEventListener('mousemove', e => {
-            mx = e.clientX; my = e.clientY;
-            cursorDot.style.left = mx + 'px';
-            cursorDot.style.top = my + 'px';
-            spotlight.style.left = mx + 'px';
-            spotlight.style.top = my + 'px';
-        });
-
-        function animateRing() {
-            rx += (mx - rx) * 0.12;
-            ry += (my - ry) * 0.12;
-            cursorRing.style.left = rx + 'px';
-            cursorRing.style.top = ry + 'px';
-            requestAnimationFrame(animateRing);
-        }
-        animateRing();
-
-        document.querySelectorAll('a, button, .skill-card, .proj-card, .svc-card').forEach(el => {
-            el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-            el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-        });
-
-        // ── Typing animation
-    const phrases = [
-    'an aspiring full stack developer.',
-    'building responsive web applications.',
-    'developing backend solutions with PHP & MySQL.',
-    'learning modern web technologies.',
-    'turning ideas into real-world applications.'
-];
-        let pi = 0, ci = 0, deleting = false;
-        const typingEl = document.getElementById('typingText');
-
-        function type() {
-            const phrase = phrases[pi];
-            if (!deleting) {
-                typingEl.textContent = phrase.slice(0, ++ci);
-                if (ci === phrase.length) { deleting = true; setTimeout(type, 1800); return; }
-            } else {
-                typingEl.textContent = phrase.slice(0, --ci);
-                if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
-            }
-            setTimeout(type, deleting ? 45 : 80);
-        }
-        type();
-
-        // ── Skill bars on scroll
-        const barObs = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
-                        bar.style.width = bar.dataset.width + '%';
-                    });
-                    barObs.unobserve(entry.target);
+            function type() {
+                const phrase = phrases[pi];
+                if (!deleting) {
+                    typingEl.textContent = phrase.slice(0, ++ci);
+                    if (ci === phrase.length) { deleting = true; setTimeout(type, 1800); return; }
+                } else {
+                    typingEl.textContent = phrase.slice(0, --ci);
+                    if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
                 }
-            });
-        }, { threshold: 0.3 });
-        document.querySelectorAll('.skill-card').forEach(c => barObs.observe(c));
+                setTimeout(type, deleting ? 45 : 80);
+            }
+            type();
+        }
+
+        // ── Contact form: send in the background, no page redirect
+        const form = document.getElementById('contactForm');
+        const statusEl = document.getElementById('formStatus');
+        form.addEventListener('submit', async e => {
+            e.preventDefault();
+            const btn = form.querySelector('button[type="submit"]');
+            const label = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+            statusEl.className = 'form-status';
+            statusEl.textContent = '';
+            try {
+                const res = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { Accept: 'application/json' }
+                });
+                if (!res.ok) throw new Error('Request failed');
+                form.reset();
+                statusEl.classList.add('ok');
+                statusEl.textContent = 'Thanks! Your message was sent. I will get back to you soon.';
+            } catch (err) {
+                statusEl.classList.add('err');
+                statusEl.innerHTML = 'Sorry, that did not send. Please email me directly at <a href="mailto:paolorubico13@gmail.com">paolorubico13@gmail.com</a>.';
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = label;
+            }
+        });
     </script>
 </body>
 
